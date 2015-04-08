@@ -1,6 +1,6 @@
 # User Stories
 
-## Recherche de musée 
+## Recherche de musées 
 
 ### Description
 
